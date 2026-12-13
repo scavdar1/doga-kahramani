@@ -1,0 +1,269 @@
+fileFormatVersion: 2
+guid: 88b9a8fa94fc54a008344367c187ac94
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1114643008307163600
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_0"
+  - first:
+      213: -2615476058801444957
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_1"
+  - first:
+      213: 787357380530374545
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_2"
+  - first:
+      213: 5032850984821087719
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_3"
+  - first:
+      213: 1613804939627624172
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_4"
+  - first:
+      213: -321727321141984512
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_5"
+  - first:
+      213: 5655288949265209824
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_6"
+  - first:
+      213: 3247869492682882076
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_7"
+  - first:
+      213: 8785243403132159498
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_8"
+  - first:
+      213: 2889280784116903094
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_9"
+  - first:
+      213: -462375838319351351
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_10"
+  - first:
+      213: -9141423213933358951
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_11"
+  - first:
+      213: -1479477440500164021
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_12"
+  - first:
+      213: -3501489724050417810
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_13"
+  - first:
+      213: -4801192984537197172
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_14"
+  - first:
+      213: 5948526359604073870
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_15"
+  - first:
+      213: -5099132195116166703
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_16"
+  - first:
+      213: 8054257675342583529
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_17"
+  - first:
+      213: -6117568546377687983
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_18"
+  - first:
+      213: 7540817749258602718
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_19"
+  - first:
+      213: -2141885080333461750
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_20"
+  - first:
+      213: -4236111369828999962
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_21"
+  - first:
+      213: 911523372017995822
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_22"
+  - first:
+      213: 7458030184924542424
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_23"
+  - first:
+      213: -3114485519577191595
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_24"
+  - first:
+      213: 1942642350639750094
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_25"
+  - first:
+      213: -3298253117024248871
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_26"
+  - first:
+      213: 471391193364241696
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_27"
+  - first:
+      213: -3833847119356909782
+    second: "S\u0327eyma-C\u0327avdar-Storyboard (20)_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "S\u0327eyma-C\u0327avdar-Storyboard (20)_28"
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 215
+        width: 868
+        height: 650
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27a3978b507bcac0800000000000000
+      internalID: -3833847119356909782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b3c70389df1347f8b021b41bc0f4938
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_0": -1114643008307163600
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_1": -2615476058801444957
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_10": -462375838319351351
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_11": -9141423213933358951
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_12": -1479477440500164021
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_13": -3501489724050417810
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_14": -4801192984537197172
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_15": 5948526359604073870
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_16": -5099132195116166703
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_17": 8054257675342583529
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_18": -6117568546377687983
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_19": 7540817749258602718
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_2": 787357380530374545
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_20": -2141885080333461750
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_21": -4236111369828999962
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_22": 911523372017995822
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_23": 7458030184924542424
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_24": -3114485519577191595
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_25": 1942642350639750094
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_26": -3298253117024248871
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_27": 471391193364241696
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_28": -3833847119356909782
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_29": 982075191
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_3": 5032850984821087719
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_4": 1613804939627624172
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_5": -321727321141984512
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_6": 5655288949265209824
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_7": 3247869492682882076
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_8": 8785243403132159498
+      "S\u0327eyma-C\u0327avdar-Storyboard (20)_9": 2889280784116903094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
